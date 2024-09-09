@@ -1,7 +1,7 @@
 ## Yolo Actor
 
-Messages: 
-Detect: The YoloActor receive a Detect message with the local path to the image, the process it 
+### Messages 
+* Detect: The YoloActor receive a Detect message with the local path to the image, the image is processed and it returns the Bboxes with the Predictions 
 
 
 ```mermaid
